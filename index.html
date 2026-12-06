@@ -537,7 +537,7 @@
         <p class="font-serif italic text-xl muted-text mt-2">Little glimpses of Abhijeet &amp; Ankita</p>
       </div>
 
-      <div id="frames-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-7"></div>
+      <div id="frames-grid" class="grid grid-cols-1 sm:grid-cols-3 gap-6 sm:gap-7 max-w-5xl mx-auto"></div>
     </div>
   </section>
 
@@ -564,84 +564,7 @@
   </div>
 
   <!-- ======================================================================= -->
-  <!-- 5. 1-TAP WHATSAPP RSVP & BLESSINGS GUESTBOOK WALL                       -->
-  <!-- ======================================================================= -->
-  <section id="rsvp" class="py-16 md:py-24 px-4 sm:px-6 max-w-6xl mx-auto">
-    <div class="text-center mb-12">
-      <span class="font-cinzel text-xs font-bold tracking-[0.3em] uppercase accent-text">Kindly Respond</span>
-      <h2 class="font-cinzel text-3xl sm:text-5xl font-extrabold deep-text mt-1">RSVP &amp; Blessings</h2>
-      <div class="w-20 h-1 rounded-full mx-auto mt-4 bg-gradient-to-r from-rose-400 via-amber-400 to-rose-400"></div>
-      <p class="font-serif italic text-xl muted-text mt-2">
-        Confirm your presence for the Wedding at Circus Maidan HCL MINES, Ghatshila on 22nd February 2027 (7:00 PM onwards)
-      </p>
-    </div>
-
-    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
-      <div class="lg:col-span-7 royal-card rounded-[2rem] p-7 sm:p-10">
-        <h3 class="font-cinzel text-2xl font-extrabold deep-text mb-1">Confirm Attendance</h3>
-        <p class="text-xs muted-text mb-6">
-          Fill in your details below to send an instant RSVP message via WhatsApp.
-        </p>
-
-        <form id="rsvp-form" class="space-y-4">
-          <div>
-            <label class="block font-cinzel text-xs font-bold uppercase tracking-widest deep-text mb-1.5">Your Full Name *</label>
-            <input type="text" id="guest-name" required placeholder="e.g. Rajesh Sharma & Family"
-                   class="w-full px-4 py-3 rounded-xl bg-white border border-rose-300 text-rose-950 placeholder-rose-400 text-sm focus:outline-none focus:ring-2 focus:ring-rose-400" />
-          </div>
-
-          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-            <div>
-              <label class="block font-cinzel text-xs font-bold uppercase tracking-widest deep-text mb-1.5">Number of Guests *</label>
-              <select id="guest-count" class="w-full px-4 py-3 rounded-xl bg-white border border-rose-300 text-rose-950 text-sm focus:outline-none focus:ring-2 focus:ring-rose-400">
-                <option value="1 Guest">1 Guest</option>
-                <option value="2 Guests" selected>2 Guests</option>
-                <option value="3 Guests">3 Guests</option>
-                <option value="4+ Family Members">4+ Family Members</option>
-              </select>
-            </div>
-            <div>
-              <label class="block font-cinzel text-xs font-bold uppercase tracking-widest deep-text mb-1.5">Response *</label>
-              <select id="guest-status" class="w-full px-4 py-3 rounded-xl bg-white border border-rose-300 text-rose-950 text-sm focus:outline-none focus:ring-2 focus:ring-rose-400">
-                <option value="Joyfully Attending">Joyfully Attending</option>
-                <option value="Sending Warmest Blessings">Sending Warmest Blessings</option>
-              </select>
-            </div>
-          </div>
-
-          <div>
-            <label class="block font-cinzel text-xs font-bold uppercase tracking-widest deep-text mb-1.5">Arrival / Dietary Note</label>
-            <input type="text" id="guest-note" placeholder="e.g. Arriving by evening train, Pure Veg"
-                   class="w-full px-4 py-3 rounded-xl bg-white border border-rose-300 text-rose-950 placeholder-rose-400 text-sm focus:outline-none focus:ring-2 focus:ring-rose-400" />
-          </div>
-
-          <button type="submit" class="w-full royal-btn py-4 px-6 rounded-xl font-cinzel font-bold text-xs tracking-[0.22em] uppercase transition mt-2">
-            Send RSVP On WhatsApp
-          </button>
-        </form>
-      </div>
-
-      <div class="lg:col-span-5 royal-card rounded-[2rem] p-7 sm:p-10">
-        <h3 class="font-cinzel text-2xl font-extrabold deep-text mb-1">Blessings Wall</h3>
-        <p class="text-xs muted-text mb-5">Leave a heartfelt blessing for Abhijeet &amp; Ankita.</p>
-
-        <form id="wish-form" class="space-y-3 mb-6">
-          <input type="text" id="wish-sender" required placeholder="Your Name"
-                 class="w-full px-3.5 py-2.5 rounded-xl bg-white border border-rose-300 text-rose-950 placeholder-rose-400 text-xs focus:outline-none focus:ring-2 focus:ring-rose-400" />
-          <textarea id="wish-body" required rows="2" placeholder="Write your wishes..."
-                    class="w-full px-3.5 py-2.5 rounded-xl bg-white border border-rose-300 text-rose-950 placeholder-rose-400 text-xs focus:outline-none focus:ring-2 focus:ring-rose-400"></textarea>
-          <button type="submit" class="w-full py-2.5 rounded-xl border border-rose-300 bg-rose-50 hover:bg-rose-100 font-cinzel font-bold text-xs uppercase tracking-widest deep-text transition">
-            Post Blessing
-          </button>
-        </form>
-
-        <div id="wishes-list" class="space-y-3 max-h-60 overflow-y-auto pr-1"></div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ======================================================================= -->
-  <!-- 6. FOOTER                                                               -->
+  <!-- 5. FOOTER                                                               -->
   <!-- ======================================================================= -->
   <footer class="py-16 px-4 text-center border-t border-rose-300/70 bg-white/65 backdrop-blur-md">
     <div class="max-w-3xl mx-auto space-y-5">
@@ -921,13 +844,6 @@
         tag: 'Candid Moments'
       },
       {
-        filename: '135575.jpg',
-        src: './135575.jpg',
-        fallback: buildIllustratedFallback('Festive Lights & Grace', 'Upload 135575.jpg to GitHub repo root', '135575.jpg', '#FEF3C7', '#FCA5A5'),
-        title: 'Festive Lights & Grace',
-        tag: 'Celebration Vibes'
-      },
-      {
         filename: '135571.jpg',
         src: './135571.jpg',
         fallback: buildIllustratedFallback('Under Evening Lanterns', 'Upload 135571.jpg to GitHub repo root', '135571.jpg', '#FCE7F3', '#FB7188'),
@@ -984,61 +900,7 @@
       lb.classList.remove('flex');
     }
 
-    // --- 6. 1-TAP WHATSAPP RSVP ---
-    document.getElementById('rsvp-form').addEventListener('submit', function (e) {
-      e.preventDefault();
-      const name = document.getElementById('guest-name').value.trim();
-      const count = document.getElementById('guest-count').value;
-      const status = document.getElementById('guest-status').value;
-      const note = document.getElementById('guest-note').value.trim();
-
-      const msg = `*RSVP: Abhijeet & Ankita*\n` +
-                  `*Event:* Wedding Ceremony (22nd Feb, Circus Maidan HCL MINES, Ghatshila - 7 PM)\n` +
-                  `*Guest:* ${name}\n` +
-                  `*Count:* ${count}\n` +
-                  `*Response:* ${status}\n` +
-                  (note ? `*Note:* ${note}\n` : '') +
-                  `\nWarmest wishes to the Nayak family!`;
-
-      window.open(`https://wa.me/?text=${encodeURIComponent(msg)}`, '_blank');
-    });
-
-    // --- 7. BLESSINGS GUESTBOOK ---
-    const INITIAL_WISHES = [
-      { sender: 'Nayak Family', body: 'With joyful hearts, we await your gracious presence to bless Abhijeet & Ankita.' }
-    ];
-
-    function getWishes() {
-      const saved = localStorage.getItem('wishes_abhijeet_ankita_v2_wedding');
-      return saved ? JSON.parse(saved) : INITIAL_WISHES;
-    }
-
-    function renderWishes() {
-      const list = document.getElementById('wishes-list');
-      list.innerHTML = getWishes().map(w => `
-        <div class="p-3.5 rounded-2xl bg-rose-50/90 border border-rose-200 text-xs">
-          <p class="font-serif italic text-base deep-text">"${w.body}"</p>
-          <span class="block font-cinzel text-[11px] font-bold accent-text mt-1">— ${w.sender}</span>
-        </div>
-      `).join('');
-    }
-    renderWishes();
-
-    document.getElementById('wish-form').addEventListener('submit', function (e) {
-      e.preventDefault();
-      const sender = document.getElementById('wish-sender').value.trim();
-      const body = document.getElementById('wish-body').value.trim();
-      if (!sender || !body) return;
-      const items = getWishes();
-      items.unshift({ sender, body });
-      localStorage.setItem('wishes_abhijeet_ankita_v2_wedding', JSON.stringify(items));
-      document.getElementById('wish-sender').value = '';
-      document.getElementById('wish-body').value = '';
-      renderWishes();
-      showToast('Your blessing has been posted!');
-    });
-
-    // --- 8. AMBIENT FLOATING ROSE PETALS CANVAS ---
+    // --- 6. AMBIENT FLOATING ROSE PETALS CANVAS ---
     const canvas = document.getElementById('petal-canvas');
     const ctx = canvas.getContext('2d');
     function resizeCanvas() {
